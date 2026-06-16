@@ -1,0 +1,6 @@
+{
+  "name": "AI Dubbed Player",
+  "description": "Video player with real-time AI voice dubbing and dynamic multi-language subtitle translation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
